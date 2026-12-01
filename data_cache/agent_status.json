@@ -1,31 +1,31 @@
 {
-  "started_at": "2026-11-30T08:42:15.123055+00:00",
+  "started_at": "2026-12-01T02:34:25.885579+00:00",
   "ok": true,
   "plan_before": {
     "universe_rows": 2192,
-    "universe_due": false,
-    "prices_due": 2192,
-    "sec_due": false,
-    "finnhub_due": 2087,
+    "universe_due": true,
+    "prices_due": 174,
+    "sec_due": true,
+    "finnhub_due": 1746,
     "finnhub_cached": 811,
     "price_cached": 2165
   },
-  "finished_at": "2026-11-30T09:27:46.426511+00:00",
-  "elapsed_seconds": 2729.4,
+  "finished_at": "2026-12-01T03:25:04.410431+00:00",
+  "elapsed_seconds": 3036.6,
   "counters": {
-    "universe_updated": 0,
-    "prices_requested": 2192,
-    "prices_responses": 2142,
-    "prices_useful": 1969,
-    "sec_rows": 0,
-    "finnhub_requested": 1524,
-    "finnhub_responses": 1400,
+    "universe_updated": 2195,
+    "prices_requested": 182,
+    "prices_responses": 181,
+    "prices_useful": 6,
+    "sec_rows": 511,
+    "finnhub_requested": 1552,
+    "finnhub_responses": 1397,
     "finnhub_useful": 0,
-    "finnhub_errors": 1335,
+    "finnhub_errors": 1319,
     "rate_limited": 0
   },
   "coverage": {
-    "universe": 2142,
+    "universe": 2146,
     "eligible": 363,
     "full_eligible": 337,
     "lite_eligible": 26,
@@ -37,13 +37,13 @@
     "min_confidence": 60.0
   },
   "plan_after": {
-    "universe_rows": 2192,
+    "universe_rows": 2195,
     "universe_due": false,
     "prices_due": 0,
     "sec_due": false,
-    "finnhub_due": 1728,
-    "finnhub_cached": 811,
-    "price_cached": 2165
+    "finnhub_due": 1713,
+    "finnhub_cached": 812,
+    "price_cached": 2172
   },
   "tier_counts": {
     "full": 337,
@@ -51,16 +51,16 @@
     "eligible": 363
   },
   "messages": [
-    "Universum ist frisch – übersprungen.",
-    "Kurse: 2192 fällig · 1969 erfolgreich. Frische Kurse blieben im Cache.",
-    "SEC-Fundamentals sind frisch – übersprungen.",
-    "Finnhub: 1400 Antworten · 0 mit breiter Kennzahlenabdeckung · 1335 Fehler. Auch dünne erfolgreiche Antworten werden jetzt 14 Tage gecacht statt immer neu geladen."
+    "Universum aktualisiert: 2.195 Aktien.",
+    "Kurse: 182 fällig · 6 erfolgreich. Frische Kurse blieben im Cache.",
+    "SEC: 511 US-Aktien aktualisiert.",
+    "Finnhub: 1397 Antworten · 0 mit breiter Kennzahlenabdeckung · 1319 Fehler. Auch dünne erfolgreiche Antworten werden jetzt 14 Tage gecacht statt immer neu geladen."
   ],
   "cache_rows": {
-    "universe": 2192,
+    "universe": 2195,
     "sec": 513,
-    "finnhub": 811,
-    "prices": 2165,
-    "history": 22750
+    "finnhub": 812,
+    "prices": 2172,
+    "history": 23100
   }
 }
