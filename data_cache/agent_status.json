@@ -1,27 +1,27 @@
 {
-  "started_at": "2026-12-01T02:34:25.885579+00:00",
+  "started_at": "2026-12-01T22:49:55.749409+00:00",
   "ok": true,
   "plan_before": {
-    "universe_rows": 2192,
-    "universe_due": true,
-    "prices_due": 174,
-    "sec_due": true,
-    "finnhub_due": 1746,
-    "finnhub_cached": 811,
-    "price_cached": 2165
+    "universe_rows": 2195,
+    "universe_due": false,
+    "prices_due": 2189,
+    "sec_due": false,
+    "finnhub_due": 1716,
+    "finnhub_cached": 812,
+    "price_cached": 2172
   },
-  "finished_at": "2026-12-01T03:25:04.410431+00:00",
-  "elapsed_seconds": 3036.6,
+  "finished_at": "2026-12-01T23:40:14.195901+00:00",
+  "elapsed_seconds": 3017.0,
   "counters": {
-    "universe_updated": 2195,
-    "prices_requested": 182,
-    "prices_responses": 181,
-    "prices_useful": 6,
-    "sec_rows": 511,
-    "finnhub_requested": 1552,
-    "finnhub_responses": 1397,
+    "universe_updated": 0,
+    "prices_requested": 2189,
+    "prices_responses": 2140,
+    "prices_useful": 1966,
+    "sec_rows": 0,
+    "finnhub_requested": 1360,
+    "finnhub_responses": 1224,
     "finnhub_useful": 0,
-    "finnhub_errors": 1319,
+    "finnhub_errors": 1156,
     "rate_limited": 0
   },
   "coverage": {
@@ -41,7 +41,7 @@
     "universe_due": false,
     "prices_due": 0,
     "sec_due": false,
-    "finnhub_due": 1713,
+    "finnhub_due": 1717,
     "finnhub_cached": 812,
     "price_cached": 2172
   },
@@ -51,10 +51,10 @@
     "eligible": 363
   },
   "messages": [
-    "Universum aktualisiert: 2.195 Aktien.",
-    "Kurse: 182 fällig · 6 erfolgreich. Frische Kurse blieben im Cache.",
-    "SEC: 511 US-Aktien aktualisiert.",
-    "Finnhub: 1397 Antworten · 0 mit breiter Kennzahlenabdeckung · 1319 Fehler. Auch dünne erfolgreiche Antworten werden jetzt 14 Tage gecacht statt immer neu geladen."
+    "Universum ist frisch – übersprungen.",
+    "Kurse: 2189 fällig · 1966 erfolgreich. Frische Kurse blieben im Cache.",
+    "SEC-Fundamentals sind frisch – übersprungen.",
+    "Finnhub: 1224 Antworten · 0 mit breiter Kennzahlenabdeckung · 1156 Fehler. Auch dünne erfolgreiche Antworten werden jetzt 14 Tage gecacht statt immer neu geladen."
   ],
   "cache_rows": {
     "universe": 2195,
