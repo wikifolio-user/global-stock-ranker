@@ -1,17 +1,17 @@
 {
-  "started_at": "2026-12-02T21:42:49.355463+00:00",
+  "started_at": "2026-12-04T01:13:05.454347+00:00",
   "ok": true,
   "plan_before": {
     "universe_rows": 2195,
     "universe_due": false,
     "prices_due": 2195,
     "sec_due": false,
-    "finnhub_due": 1720,
+    "finnhub_due": 1757,
     "finnhub_cached": 812,
     "price_cached": 2172
   },
-  "finished_at": "2026-12-02T22:33:07.751564+00:00",
-  "elapsed_seconds": 3016.5,
+  "finished_at": "2026-12-04T02:03:20.171689+00:00",
+  "elapsed_seconds": 3013.2,
   "counters": {
     "universe_updated": 0,
     "prices_requested": 2195,
@@ -41,7 +41,7 @@
     "universe_due": false,
     "prices_due": 0,
     "sec_due": false,
-    "finnhub_due": 1718,
+    "finnhub_due": 1720,
     "finnhub_cached": 812,
     "price_cached": 2172
   },
@@ -61,6 +61,6 @@
     "sec": 513,
     "finnhub": 812,
     "prices": 2172,
-    "history": 23450
+    "history": 23800
   }
 }
