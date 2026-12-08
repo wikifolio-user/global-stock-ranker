@@ -1,66 +1,66 @@
 {
-  "started_at": "2026-12-08T02:18:14.179992+00:00",
+  "started_at": "2026-12-08T15:40:22.559418+00:00",
   "ok": true,
   "plan_before": {
     "universe_rows": 2195,
-    "universe_due": false,
-    "prices_due": 175,
-    "sec_due": false,
-    "finnhub_due": 1751,
+    "universe_due": true,
+    "prices_due": 2195,
+    "sec_due": true,
+    "finnhub_due": 1721,
     "finnhub_cached": 812,
     "price_cached": 2172
   },
-  "finished_at": "2026-12-08T03:08:42.368257+00:00",
-  "elapsed_seconds": 3026.8,
+  "finished_at": "2026-12-08T16:31:35.628733+00:00",
+  "elapsed_seconds": 3071.1,
   "counters": {
-    "universe_updated": 0,
-    "prices_requested": 175,
-    "prices_responses": 174,
-    "prices_useful": 0,
-    "sec_rows": 0,
-    "finnhub_requested": 1520,
-    "finnhub_responses": 1368,
+    "universe_updated": 2128,
+    "prices_requested": 2128,
+    "prices_responses": 2081,
+    "prices_useful": 1913,
+    "sec_rows": 488,
+    "finnhub_requested": 1360,
+    "finnhub_responses": 1224,
     "finnhub_useful": 0,
-    "finnhub_errors": 1292,
+    "finnhub_errors": 1156,
     "rate_limited": 0
   },
   "coverage": {
-    "universe": 2146,
-    "eligible": 363,
-    "full_eligible": 337,
+    "universe": 2081,
+    "eligible": 353,
+    "full_eligible": 327,
     "lite_eligible": 26,
     "non_us_eligible": 31,
-    "coverage_pct": 16.9,
+    "coverage_pct": 17.0,
     "non_us_coverage_pct": 1.9,
     "status": "Vorläufig",
     "min_completeness": 55.0,
     "min_confidence": 60.0
   },
   "plan_after": {
-    "universe_rows": 2195,
-    "universe_due": true,
+    "universe_rows": 2128,
+    "universe_due": false,
     "prices_due": 0,
-    "sec_due": true,
-    "finnhub_due": 1721,
+    "sec_due": false,
+    "finnhub_due": 1647,
     "finnhub_cached": 812,
-    "price_cached": 2172
+    "price_cached": 2182
   },
   "tier_counts": {
-    "full": 337,
+    "full": 327,
     "global_lite": 26,
-    "eligible": 363
+    "eligible": 353
   },
   "messages": [
-    "Universum ist frisch – übersprungen.",
-    "Kurse: 175 fällig · 0 erfolgreich. Frische Kurse blieben im Cache.",
-    "SEC-Fundamentals sind frisch – übersprungen.",
-    "Finnhub: 1368 Antworten · 0 mit breiter Kennzahlenabdeckung · 1292 Fehler. Auch dünne erfolgreiche Antworten werden jetzt 14 Tage gecacht statt immer neu geladen."
+    "Universum aktualisiert: 2.128 Aktien.",
+    "Kurse: 2128 fällig · 1913 erfolgreich. Frische Kurse blieben im Cache.",
+    "SEC: 488 US-Aktien aktualisiert.",
+    "Finnhub: 1224 Antworten · 0 mit breiter Kennzahlenabdeckung · 1156 Fehler. Auch dünne erfolgreiche Antworten werden jetzt 14 Tage gecacht statt immer neu geladen."
   ],
   "cache_rows": {
-    "universe": 2195,
-    "sec": 513,
+    "universe": 2128,
+    "sec": 514,
     "finnhub": 812,
-    "prices": 2172,
+    "prices": 2182,
     "history": 25200
   }
 }
