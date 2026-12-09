@@ -1,27 +1,27 @@
 {
-  "started_at": "2026-12-08T15:40:22.559418+00:00",
+  "started_at": "2026-12-09T01:56:07.716191+00:00",
   "ok": true,
   "plan_before": {
-    "universe_rows": 2195,
-    "universe_due": true,
-    "prices_due": 2195,
-    "sec_due": true,
-    "finnhub_due": 1721,
+    "universe_rows": 2128,
+    "universe_due": false,
+    "prices_due": 170,
+    "sec_due": false,
+    "finnhub_due": 1648,
     "finnhub_cached": 812,
-    "price_cached": 2172
+    "price_cached": 2182
   },
-  "finished_at": "2026-12-08T16:31:35.628733+00:00",
-  "elapsed_seconds": 3071.1,
+  "finished_at": "2026-12-09T02:46:54.077263+00:00",
+  "elapsed_seconds": 3045.2,
   "counters": {
-    "universe_updated": 2128,
-    "prices_requested": 2128,
-    "prices_responses": 2081,
-    "prices_useful": 1913,
-    "sec_rows": 488,
-    "finnhub_requested": 1360,
-    "finnhub_responses": 1224,
+    "universe_updated": 0,
+    "prices_requested": 170,
+    "prices_responses": 168,
+    "prices_useful": 0,
+    "sec_rows": 0,
+    "finnhub_requested": 1520,
+    "finnhub_responses": 1368,
     "finnhub_useful": 0,
-    "finnhub_errors": 1156,
+    "finnhub_errors": 1292,
     "rate_limited": 0
   },
   "coverage": {
@@ -51,16 +51,16 @@
     "eligible": 353
   },
   "messages": [
-    "Universum aktualisiert: 2.128 Aktien.",
-    "Kurse: 2128 fällig · 1913 erfolgreich. Frische Kurse blieben im Cache.",
-    "SEC: 488 US-Aktien aktualisiert.",
-    "Finnhub: 1224 Antworten · 0 mit breiter Kennzahlenabdeckung · 1156 Fehler. Auch dünne erfolgreiche Antworten werden jetzt 14 Tage gecacht statt immer neu geladen."
+    "Universum ist frisch – übersprungen.",
+    "Kurse: 170 fällig · 0 erfolgreich. Frische Kurse blieben im Cache.",
+    "SEC-Fundamentals sind frisch – übersprungen.",
+    "Finnhub: 1368 Antworten · 0 mit breiter Kennzahlenabdeckung · 1292 Fehler. Auch dünne erfolgreiche Antworten werden jetzt 14 Tage gecacht statt immer neu geladen."
   ],
   "cache_rows": {
     "universe": 2128,
     "sec": 514,
     "finnhub": 812,
     "prices": 2182,
-    "history": 25200
+    "history": 25550
   }
 }
