@@ -1,27 +1,27 @@
 {
-  "started_at": "2026-12-15T19:39:22.311045+00:00",
+  "started_at": "2026-12-16T09:14:07.269388+00:00",
   "ok": true,
   "plan_before": {
-    "universe_rows": 2128,
-    "universe_due": true,
-    "prices_due": 2128,
-    "sec_due": true,
-    "finnhub_due": 1723,
+    "universe_rows": 2125,
+    "universe_due": false,
+    "prices_due": 169,
+    "sec_due": false,
+    "finnhub_due": 1653,
     "finnhub_cached": 812,
-    "price_cached": 2182
+    "price_cached": 2183
   },
-  "finished_at": "2026-12-15T20:30:38.317936+00:00",
-  "elapsed_seconds": 3074.7,
+  "finished_at": "2026-12-16T10:03:14.917305+00:00",
+  "elapsed_seconds": 2946.4,
   "counters": {
-    "universe_updated": 2125,
-    "prices_requested": 2125,
-    "prices_responses": 2078,
-    "prices_useful": 1911,
-    "sec_rows": 488,
-    "finnhub_requested": 1280,
-    "finnhub_responses": 1152,
-    "finnhub_useful": 0,
-    "finnhub_errors": 1088,
+    "universe_updated": 0,
+    "prices_requested": 169,
+    "prices_responses": 167,
+    "prices_useful": 0,
+    "sec_rows": 0,
+    "finnhub_requested": 1555,
+    "finnhub_responses": 1400,
+    "finnhub_useful": 1,
+    "finnhub_errors": 1321,
     "rate_limited": 0
   },
   "coverage": {
@@ -41,7 +41,7 @@
     "universe_due": false,
     "prices_due": 0,
     "sec_due": false,
-    "finnhub_due": 1652,
+    "finnhub_due": 1641,
     "finnhub_cached": 812,
     "price_cached": 2183
   },
@@ -51,16 +51,16 @@
     "eligible": 353
   },
   "messages": [
-    "Universum aktualisiert: 2.125 Aktien.",
-    "Kurse: 2125 fällig · 1911 erfolgreich. Frische Kurse blieben im Cache.",
-    "SEC: 488 US-Aktien aktualisiert.",
-    "Finnhub: 1152 Antworten · 0 mit breiter Kennzahlenabdeckung · 1088 Fehler. Auch dünne erfolgreiche Antworten werden jetzt 14 Tage gecacht statt immer neu geladen."
+    "Universum ist frisch – übersprungen.",
+    "Kurse: 169 fällig · 0 erfolgreich. Frische Kurse blieben im Cache.",
+    "SEC-Fundamentals sind frisch – übersprungen.",
+    "Finnhub: 1400 Antworten · 1 mit breiter Kennzahlenabdeckung · 1321 Fehler. Auch dünne erfolgreiche Antworten werden jetzt 14 Tage gecacht statt immer neu geladen."
   ],
   "cache_rows": {
     "universe": 2125,
     "sec": 514,
     "finnhub": 812,
     "prices": 2183,
-    "history": 27650
+    "history": 28000
   }
 }
