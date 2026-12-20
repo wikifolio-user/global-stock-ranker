@@ -1,5 +1,5 @@
 {
-  "started_at": "2026-12-20T05:17:34.493500+00:00",
+  "started_at": "2026-12-20T14:39:38.748721+00:00",
   "ok": true,
   "plan_before": {
     "universe_rows": 2125,
@@ -10,8 +10,8 @@
     "finnhub_cached": 812,
     "price_cached": 2183
   },
-  "finished_at": "2026-12-20T06:04:36.266893+00:00",
-  "elapsed_seconds": 2820.0,
+  "finished_at": "2026-12-20T15:25:40.339790+00:00",
+  "elapsed_seconds": 2759.4,
   "counters": {
     "universe_updated": 0,
     "prices_requested": 169,
