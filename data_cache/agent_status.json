@@ -1,27 +1,27 @@
 {
-  "started_at": "2026-12-27T05:59:19.552833+00:00",
+  "started_at": "2026-12-27T15:27:33.163779+00:00",
   "ok": true,
   "plan_before": {
     "universe_rows": 2125,
     "universe_due": false,
-    "prices_due": 2125,
+    "prices_due": 170,
     "sec_due": false,
     "finnhub_due": 1524,
     "finnhub_cached": 814,
     "price_cached": 2186
   },
-  "finished_at": "2026-12-27T06:49:24.272196+00:00",
-  "elapsed_seconds": 3002.9,
+  "finished_at": "2026-12-27T16:15:03.719873+00:00",
+  "elapsed_seconds": 2848.3,
   "counters": {
     "universe_updated": 0,
-    "prices_requested": 2125,
-    "prices_responses": 2079,
-    "prices_useful": 1910,
+    "prices_requested": 170,
+    "prices_responses": 169,
+    "prices_useful": 0,
     "sec_rows": 0,
-    "finnhub_requested": 1595,
-    "finnhub_responses": 1396,
+    "finnhub_requested": 1599,
+    "finnhub_responses": 1400,
     "finnhub_useful": 0,
-    "finnhub_errors": 1316,
+    "finnhub_errors": 1320,
     "rate_limited": 0
   },
   "coverage": {
@@ -52,9 +52,9 @@
   },
   "messages": [
     "Universum ist frisch – übersprungen.",
-    "Kurse: 2125 fällig · 1910 erfolgreich. Frische Kurse blieben im Cache.",
+    "Kurse: 170 fällig · 0 erfolgreich. Frische Kurse blieben im Cache.",
     "SEC-Fundamentals sind frisch – übersprungen.",
-    "Finnhub: 1396 Antworten · 0 mit breiter Kennzahlenabdeckung · 1316 Fehler. Auch dünne erfolgreiche Antworten werden jetzt 14 Tage gecacht statt immer neu geladen."
+    "Finnhub: 1400 Antworten · 0 mit breiter Kennzahlenabdeckung · 1320 Fehler. Auch dünne erfolgreiche Antworten werden jetzt 14 Tage gecacht statt immer neu geladen."
   ],
   "cache_rows": {
     "universe": 2125,
