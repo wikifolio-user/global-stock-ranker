@@ -1,27 +1,27 @@
 {
-  "started_at": "2026-12-30T06:49:18.681498+00:00",
+  "started_at": "2026-12-30T16:17:16.362741+00:00",
   "ok": true,
   "plan_before": {
-    "universe_rows": 2125,
-    "universe_due": true,
-    "prices_due": 170,
-    "sec_due": true,
-    "finnhub_due": 1575,
+    "universe_rows": 2124,
+    "universe_due": false,
+    "prices_due": 2123,
+    "sec_due": false,
+    "finnhub_due": 1570,
     "finnhub_cached": 814,
-    "price_cached": 2186
+    "price_cached": 2187
   },
-  "finished_at": "2026-12-30T07:38:25.240355+00:00",
-  "elapsed_seconds": 2944.2,
+  "finished_at": "2026-12-30T17:07:40.279609+00:00",
+  "elapsed_seconds": 3022.0,
   "counters": {
-    "universe_updated": 2124,
-    "prices_requested": 170,
-    "prices_responses": 169,
-    "prices_useful": 1,
-    "sec_rows": 488,
-    "finnhub_requested": 1592,
-    "finnhub_responses": 1400,
-    "finnhub_useful": 0,
-    "finnhub_errors": 1320,
+    "universe_updated": 0,
+    "prices_requested": 2123,
+    "prices_responses": 2077,
+    "prices_useful": 1909,
+    "sec_rows": 0,
+    "finnhub_requested": 1440,
+    "finnhub_responses": 1266,
+    "finnhub_useful": 1,
+    "finnhub_errors": 1193,
     "rate_limited": 0
   },
   "coverage": {
@@ -51,10 +51,10 @@
     "eligible": 353
   },
   "messages": [
-    "Universum aktualisiert: 2.124 Aktien.",
-    "Kurse: 170 fällig · 1 erfolgreich. Frische Kurse blieben im Cache.",
-    "SEC: 488 US-Aktien aktualisiert.",
-    "Finnhub: 1400 Antworten · 0 mit breiter Kennzahlenabdeckung · 1320 Fehler. Auch dünne erfolgreiche Antworten werden jetzt 14 Tage gecacht statt immer neu geladen."
+    "Universum ist frisch – übersprungen.",
+    "Kurse: 2123 fällig · 1909 erfolgreich. Frische Kurse blieben im Cache.",
+    "SEC-Fundamentals sind frisch – übersprungen.",
+    "Finnhub: 1266 Antworten · 1 mit breiter Kennzahlenabdeckung · 1193 Fehler. Auch dünne erfolgreiche Antworten werden jetzt 14 Tage gecacht statt immer neu geladen."
   ],
   "cache_rows": {
     "universe": 2124,
