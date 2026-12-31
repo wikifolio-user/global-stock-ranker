@@ -1,27 +1,27 @@
 {
-  "started_at": "2026-12-30T22:13:29.722507+00:00",
+  "started_at": "2026-12-31T06:49:32.097515+00:00",
   "ok": true,
   "plan_before": {
     "universe_rows": 2124,
     "universe_due": false,
-    "prices_due": 0,
+    "prices_due": 170,
     "sec_due": false,
-    "finnhub_due": 1560,
+    "finnhub_due": 1619,
     "finnhub_cached": 814,
     "price_cached": 2187
   },
-  "finished_at": "2026-12-30T23:03:58.771958+00:00",
-  "elapsed_seconds": 3027.2,
+  "finished_at": "2026-12-31T07:40:15.515125+00:00",
+  "elapsed_seconds": 3041.7,
   "counters": {
     "universe_updated": 0,
-    "prices_requested": 0,
-    "prices_responses": 0,
-    "prices_useful": 0,
+    "prices_requested": 170,
+    "prices_responses": 169,
+    "prices_useful": 1,
     "sec_rows": 0,
-    "finnhub_requested": 1560,
-    "finnhub_responses": 1365,
+    "finnhub_requested": 1559,
+    "finnhub_responses": 1396,
     "finnhub_useful": 0,
-    "finnhub_errors": 1287,
+    "finnhub_errors": 1318,
     "rate_limited": 0
   },
   "coverage": {
@@ -39,9 +39,9 @@
   "plan_after": {
     "universe_rows": 2124,
     "universe_due": false,
-    "prices_due": 169,
+    "prices_due": 0,
     "sec_due": false,
-    "finnhub_due": 1560,
+    "finnhub_due": 1580,
     "finnhub_cached": 814,
     "price_cached": 2187
   },
@@ -52,15 +52,15 @@
   },
   "messages": [
     "Universum ist frisch – übersprungen.",
-    "Kurse & Trend sind bereits aktuell – 0 Downloads.",
+    "Kurse: 170 fällig · 1 erfolgreich. Frische Kurse blieben im Cache.",
     "SEC-Fundamentals sind frisch – übersprungen.",
-    "Finnhub: 1365 Antworten · 0 mit breiter Kennzahlenabdeckung · 1287 Fehler. Auch dünne erfolgreiche Antworten werden jetzt 14 Tage gecacht statt immer neu geladen."
+    "Finnhub: 1396 Antworten · 0 mit breiter Kennzahlenabdeckung · 1318 Fehler. Auch dünne erfolgreiche Antworten werden jetzt 14 Tage gecacht statt immer neu geladen."
   ],
   "cache_rows": {
     "universe": 2124,
     "sec": 514,
     "finnhub": 814,
     "prices": 2187,
-    "history": 32900
+    "history": 33250
   }
 }
